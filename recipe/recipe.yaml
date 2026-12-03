@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "2.2.0"
+  version: "2.3.0"
 
 package:
   name: pgqueuer
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/p/pgqueuer/pgqueuer-${{ version }}.tar.gz
-  sha256: 4a9a9666043eb63caa773c2a789ad38454fcdba6b0b1d945ecb429fb98a11294
+  sha256: e55d3646608beade2ac157d0d10f04135c1d459737eac6d20c825aaf472ffc84
 
 build:
   number: 0
